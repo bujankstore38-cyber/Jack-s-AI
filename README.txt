@@ -1,0 +1,1 @@
+Place your approved Jocks AI logo assets here (launcher icon can be added in Android Studio Image Asset wizard).
